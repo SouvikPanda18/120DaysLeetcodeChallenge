@@ -9,6 +9,7 @@
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,4 +58,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0234-palindrome-linked-list/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 <!---LeetCode Topics End-->
