@@ -10,6 +10,7 @@
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
+| [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -24,6 +25,7 @@
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,8 +68,17 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
+| [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 <!---LeetCode Topics End-->
