@@ -9,6 +9,7 @@
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -20,11 +21,13 @@
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -43,6 +46,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -67,6 +71,7 @@
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 ## Monotonic Stack
@@ -81,4 +86,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
 <!---LeetCode Topics End-->
