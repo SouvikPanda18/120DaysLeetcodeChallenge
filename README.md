@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -26,6 +27,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
@@ -39,6 +41,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
@@ -106,5 +109,6 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
