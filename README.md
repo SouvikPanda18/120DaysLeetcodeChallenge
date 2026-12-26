@@ -45,6 +45,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,4 +112,20 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
