@@ -50,6 +50,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [3894-traffic-signal-color](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +94,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
+| [3894-traffic-signal-color](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/3894-traffic-signal-color/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,6 +117,7 @@
 | [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
+| [3894-traffic-signal-color](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/3894-traffic-signal-color/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
