@@ -114,6 +114,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
+| [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,4 +134,8 @@
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
 <!---LeetCode Topics End-->
