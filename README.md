@@ -64,6 +64,7 @@
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0086-partition-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0086-partition-list/) | Medium |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
@@ -74,6 +75,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0234-palindrome-linked-list/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Heap (Priority Queue)
@@ -115,10 +117,12 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -127,5 +131,6 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
