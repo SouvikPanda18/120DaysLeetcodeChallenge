@@ -12,6 +12,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -132,6 +133,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,4 +143,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 <!---LeetCode Topics End-->
