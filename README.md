@@ -130,11 +130,13 @@
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0207-course-schedule/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0207-course-schedule/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
@@ -155,4 +157,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0207-course-schedule/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
