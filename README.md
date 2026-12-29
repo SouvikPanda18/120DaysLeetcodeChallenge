@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
+| [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -128,10 +129,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
@@ -146,5 +149,10 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
 | [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
