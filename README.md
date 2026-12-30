@@ -20,6 +20,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0086-partition-list](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0086-partition-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0088-merge-sorted-array/) | Easy |
@@ -39,6 +40,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -116,6 +118,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
@@ -169,4 +172,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0207-course-schedule/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
