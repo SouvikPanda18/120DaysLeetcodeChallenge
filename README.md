@@ -16,6 +16,7 @@
 | [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2100-find-good-days-to-rob-the-bank/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -42,6 +43,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0118-pascals-triangle](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0118-pascals-triangle/) | Easy |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2100-find-good-days-to-rob-the-bank/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +105,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2100-find-good-days-to-rob-the-bank/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
