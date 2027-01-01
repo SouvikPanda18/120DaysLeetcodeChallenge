@@ -16,6 +16,7 @@
 | [0994-rotting-oranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0994-rotting-oranges/) | Medium |
 | [1046-last-stone-weight](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1094-car-pooling/) | Medium |
+| [1822-sign-of-the-product-of-an-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2100-find-good-days-to-rob-the-bank/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Two Pointers
@@ -56,6 +57,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [1822-sign-of-the-product-of-an-array](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
