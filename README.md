@@ -124,6 +124,7 @@
 | [0005-longest-palindromic-substring](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0049-group-anagrams](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/0242-valid-anagram/) | Easy |
+| [1108-defanging-an-ip-address](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
 | [3894-traffic-signal-color](https://github.com/SouvikPanda18/120DaysLeetcodeChallenge/tree/main/3894-traffic-signal-color/) | Easy |
 ## Tree
